@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Os Cimbros da Itália — História, Cultura e Tradições</title>
+<meta name="description" content="A história dos Cimbros — da Jutlândia aos Alpes vênetos. Cultura, língua e tradições da comunidade cimbra do Cansiglio.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#1C2438;--ink-light:#3a4258;--parchment:#F7F2E8;--parchment-dark:#EDE5D0;
+  --gold:#B8922A;--gold-light:#D4AE56;--rust:#7A3020;--forest:#2C4A2E;
+  --stone:#8A8070;--white:#FFFFFF;--blood:#5c1a1a;
+}
+body{font-family:'Source Sans 3',sans-serif;background:var(--parchment);color:var(--ink);overflow-x:hidden}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(28,36,56,0.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,146,42,0.3)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-family:'Cinzel',serif;font-size:15px;color:var(--gold-light);letter-spacing:0.08em;text-decoration:none}
+.nav-logo span{color:rgba(255,255,255,0.5);font-size:11px;display:block;letter-spacing:0.15em;font-family:'Source Sans 3',sans-serif}
+.nav-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:12px;letter-spacing:0.06em;transition:color 0.2s}
+.nav-links a:hover{color:var(--gold-light)}
+
+.hero{height:100vh;min-height:620px;background:linear-gradient(160deg,#0e1520 0%,#1C2438 40%,#2a1a10 100%);display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;opacity:0.07}
+.hero-bg-pat{width:100%;height:100%;background-image:repeating-linear-gradient(0deg,transparent,transparent 40px,rgba(184,146,42,0.4) 40px,rgba(184,146,42,0.4) 41px),repeating-linear-gradient(90deg,transparent,transparent 40px,rgba(184,146,42,0.4) 40px,rgba(184,146,42,0.4) 41px)}
+.hero-content{position:relative;z-index:2;max-width:820px;padding:2rem}
+.eyebrow{font-size:10px;letter-spacing:0.3em;color:var(--gold);text-transform:uppercase;margin-bottom:0.75rem}
+.hero-title{font-family:'Cinzel',serif;font-size:clamp(36px,6vw,72px);font-weight:700;color:#fff;line-height:1.1;margin-bottom:1rem}
+.hero-title em{color:var(--gold-light);font-style:normal}
+.hero-sub{font-family:'Lora',serif;font-size:clamp(16px,2vw,20px);color:rgba(255,255,255,0.65);line-height:1.7;margin-bottom:2.5rem;font-style:italic}
+.hero-cimbro{font-family:'Cinzel',serif;font-size:13px;letter-spacing:0.2em;color:rgba(184,146,42,0.7);margin-bottom:3rem}
+.scroll-hint{width:30px;height:50px;border:1.5px solid rgba(255,255,255,0.25);border-radius:20px;margin:0 auto;position:relative}
+.scroll-hint::after{content:'';width:4px;height:8px;background:var(--gold);border-radius:2px;position:absolute;top:8px;left:50%;transform:translateX(-50%);animation:sd 2s ease-in-out infinite}
+@keyframes sd{0%,100%{opacity:1;top:8px}50%{opacity:0.3;top:24px}}
+
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-title{font-family:'Cinzel',serif;font-size:clamp(26px,4vw,40px);font-weight:600;color:var(--ink);line-height:1.2;margin-bottom:1.5rem}
+.sec-title.lt{color:#fff}
+.divider{width:60px;height:2px;background:var(--gold);margin-bottom:2rem}
+.lead{font-family:'Lora',serif;font-size:18px;line-height:1.8;color:var(--ink-light);margin-bottom:1.5rem}
+.btext{font-size:15px;line-height:1.9;color:var(--ink-light);margin-bottom:1rem}
+.lead.lt{color:rgba(255,255,255,0.85)}
+.btext.lt{color:rgba(255,255,255,0.72)}
+
+.intro-band{background:var(--ink);padding:3.5rem 2rem;text-align:center}
+.intro-band p{font-family:'Lora',serif;font-size:clamp(17px,2.5vw,22px);color:rgba(255,255,255,0.85);max-width:820px;margin:0 auto;line-height:1.8;font-style:italic}
+.intro-band strong{color:var(--gold-light);font-style:normal}
+
+/* HISTÓRIA GERAL */
+.historia-geral{background:var(--blood);padding:5rem 2rem}
+.hg-eyebrow{font-size:10px;letter-spacing:0.3em;color:rgba(255,200,100,0.7);text-transform:uppercase;margin-bottom:0.75rem}
+.hg-title{font-family:'Cinzel',serif;font-size:clamp(26px,4vw,42px);font-weight:700;color:var(--parchment);line-height:1.15;margin-bottom:1.5rem}
+.hg-divider{width:60px;height:2px;background:var(--gold-light);margin-bottom:2.5rem}
+.hg-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:start}
+.hg-text .lead{color:rgba(255,245,220,0.9)}
+.hg-text .btext{color:rgba(255,240,210,0.72)}
+.battles{display:flex;flex-direction:column;gap:1rem}
+.battle-card{background:rgba(0,0,0,0.3);border:0.5px solid rgba(255,200,80,0.18);border-radius:4px;padding:1.25rem 1.5rem;border-left:3px solid var(--gold)}
+.battle-year{font-family:'Cinzel',serif;font-size:22px;color:var(--gold-light);line-height:1}
+.battle-name{font-family:'Cinzel',serif;font-size:13px;color:var(--parchment);margin:0.2rem 0 0.5rem;letter-spacing:0.04em}
+.battle-desc{font-size:13px;color:rgba(255,240,210,0.65);line-height:1.7}
+.battle-card.victory{border-left-color:#b94040}
+.migration-band{background:rgba(0,0,0,0.25);border:0.5px solid rgba(255,200,80,0.12);border-radius:4px;padding:1.5rem 2rem;margin-top:2.5rem}
+.migration-band h3{font-family:'Cinzel',serif;font-size:15px;color:var(--gold-light);margin-bottom:1rem;letter-spacing:0.05em}
+.migration-steps{display:flex;flex-wrap:wrap;gap:0.5rem}
+.mstep{background:rgba(255,255,255,0.06);border:0.5px solid rgba(255,200,80,0.2);border-radius:3px;padding:0.4rem 0.9rem;font-size:12px;color:rgba(255,240,210,0.7);white-space:nowrap}
+.mstep.highlight{background:rgba(184,146,42,0.18);color:var(--gold-light);border-color:rgba(184,146,42,0.4)}
+.hg-quote{background:rgba(0,0,0,0.35);border-left:4px solid var(--gold);padding:1.5rem 2rem;margin:2.5rem 0;border-radius:0 4px 4px 0}
+.hg-quote p{font-family:'Lora',serif;font-size:16px;color:rgba(255,245,220,0.88);font-style:italic;line-height:1.8}
+.hg-quote cite{display:block;font-size:12px;color:var(--gold-light);margin-top:0.75rem;font-style:normal;letter-spacing:0.1em}
+.continuity-box{background:var(--ink);border:0.5px solid rgba(184,146,42,0.3);border-radius:4px;padding:1.75rem;margin-top:2.5rem}
+.continuity-box h3{font-family:'Cinzel',serif;font-size:15px;color:var(--gold-light);margin-bottom:0.75rem}
+.continuity-box p{font-size:14px;line-height:1.8;color:rgba(255,255,255,0.65)}
+
+/* ORIGENS */
+.origins{background:var(--white)}
+.origins-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.tl-item{display:flex;gap:1.25rem;margin-bottom:2rem;position:relative}
+.tl-item::before{content:'';position:absolute;left:16px;top:32px;bottom:-2rem;width:1px;background:var(--parchment-dark)}
+.tl-item:last-child::before{display:none}
+.tl-dot{width:33px;height:33px;min-width:33px;border-radius:50%;background:var(--parchment);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:10px;color:var(--gold);font-weight:600;z-index:1}
+.tl-content h4{font-family:'Cinzel',serif;font-size:13px;color:var(--gold);margin-bottom:0.3rem;letter-spacing:0.05em}
+.tl-content p{font-size:14px;line-height:1.7;color:var(--ink-light)}
+
+/* ASSENTAMENTOS */
+.settlements{background:var(--parchment)}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+.card{background:var(--white);border:0.5px solid var(--parchment-dark);border-radius:4px;padding:1.75rem;position:relative}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold)}
+.card.rust::before{background:var(--rust)}
+.card.forest::before{background:var(--forest)}
+.card-icon{font-size:28px;margin-bottom:1rem}
+.card h3{font-family:'Cinzel',serif;font-size:16px;color:var(--ink);margin-bottom:0.75rem}
+.card p{font-size:14px;line-height:1.8;color:var(--stone)}
+
+/* LÍNGUA */
+.language{background:var(--ink)}
+.cimbro-words{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2.5rem}
+.word-card{background:rgba(255,255,255,0.05);border:0.5px solid rgba(184,146,42,0.25);border-radius:4px;padding:1.25rem 1.5rem}
+.word-cimbro{font-family:'Cinzel',serif;font-size:20px;color:var(--gold-light);margin-bottom:0.3rem}
+.word-label{font-size:12px;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.05em}
+.word-port{font-size:14px;color:rgba(255,255,255,0.8);margin-top:0.4rem}
+
+/* CANSIGLIO */
+.territory{background:var(--forest);padding:5rem 2rem}
+.territory-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.villages{margin-top:2rem}
+.village-item{padding:0.75rem 0;border-bottom:0.5px solid rgba(255,255,255,0.1);display:flex;align-items:center;gap:1rem}
+.village-item:last-child{border-bottom:none}
+.village-dot{width:8px;height:8px;min-width:8px;border-radius:50%;background:var(--gold)}
+.village-name{font-family:'Cinzel',serif;font-size:14px;color:var(--gold-light)}
+.village-desc{font-size:13px;color:rgba(255,255,255,0.5);margin-left:auto}
+.forest-box{background:rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:2rem}
+.forest-box h3{font-family:'Cinzel',serif;font-size:18px;color:var(--gold);margin-bottom:1rem}
+.forest-box p{font-size:14px;line-height:1.8;color:rgba(255,255,255,0.7)}
+.f-stat{display:flex;gap:2rem;margin-top:1.5rem;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-num{font-family:'Cinzel',serif;font-size:28px;color:var(--gold-light)}
+.stat-label{font-size:12px;color:rgba(255,255,255,0.5);margin-top:0.2rem}
+
+/* ARTESANATO */
+.craft{background:var(--parchment-dark)}
+.craft-quote{background:var(--ink);border-left:4px solid var(--gold);padding:1.5rem 2rem;margin:2rem 0;border-radius:0 4px 4px 0}
+.craft-quote p{font-family:'Lora',serif;font-size:16px;color:rgba(255,255,255,0.85);font-style:italic;line-height:1.8}
+.craft-quote cite{display:block;font-size:12px;color:var(--gold);margin-top:0.75rem;font-style:normal;letter-spacing:0.1em}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-top:2rem}
+.tool-item{text-align:center;padding:1.25rem;background:var(--white);border:0.5px solid var(--parchment-dark);border-radius:4px}
+.tool-name{font-family:'Cinzel',serif;font-size:15px;color:var(--rust);margin-bottom:0.4rem}
+.tool-desc{font-size:13px;color:var(--stone);line-height:1.6}
+
+/* PERFIL */
+.cansiglio-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:start}
+.hl-box{background:var(--parchment);border:0.5px solid var(--parchment-dark);padding:1.5rem;border-radius:4px;margin-bottom:1.5rem}
+.hl-box h4{font-family:'Cinzel',serif;font-size:14px;color:var(--gold);margin-bottom:0.5rem}
+.hl-box p{font-size:14px;line-height:1.7;color:var(--ink-light)}
+
+/* FORMULÁRIO DE CONTATO */
+.contact-section{background:var(--parchment-dark);padding:5rem 2rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start}
+.contact-info p{font-size:15px;line-height:1.9;color:var(--ink-light);margin-bottom:1.5rem}
+.contact-detail{display:flex;align-items:flex-start;gap:0.75rem;margin-bottom:1rem}
+.contact-icon{font-size:18px;margin-top:2px}
+.contact-detail p{font-size:14px;color:var(--ink-light);margin:0;line-height:1.6}
+.contact-detail strong{color:var(--ink);display:block;font-size:13px;margin-bottom:0.1rem}
+.form-wrap{background:var(--white);border:0.5px solid var(--parchment-dark);border-radius:6px;padding:2.5rem;box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;margin-bottom:1rem}
+.form-group label{font-family:'Cinzel',serif;font-size:11px;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;margin-bottom:0.5rem}
+.form-group input,
+.form-group select,
+.form-group textarea{font-family:'Source Sans 3',sans-serif;font-size:14px;color:var(--ink);background:var(--parchment);border:1px solid var(--parchment-dark);border-radius:4px;padding:0.75rem 1rem;outline:none;transition:border-color 0.2s;width:100%}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{border-color:var(--gold)}
+.form-group textarea{resize:vertical;min-height:120px}
+.btn-submit{width:100%;background:var(--gold);color:var(--white);font-family:'Cinzel',serif;font-size:14px;letter-spacing:0.1em;border:none;border-radius:4px;padding:1rem 2rem;cursor:pointer;transition:background 0.2s;margin-top:0.5rem}
+.btn-submit:hover{background:var(--gold-light)}
+.form-note{font-size:12px;color:var(--stone);text-align:center;margin-top:1rem;line-height:1.6}
+[data-fs-success]{display:none;background:#e8f5e9;border:1px solid #a5d6a7;border-radius:4px;padding:1.5rem;text-align:center;margin-top:1rem;color:#2e7d32;font-size:15px;line-height:1.7}
+[data-fs-error]{display:none;background:#fdecea;border:1px solid #ef9a9a;border-radius:4px;padding:1rem 1.25rem;text-align:center;margin-bottom:1rem;color:#c62828;font-size:14px;line-height:1.6}
+span[data-fs-error]{display:block;background:none;border:none;padding:0.2rem 0 0;text-align:left;color:#c62828;font-size:12px;margin-bottom:0.25rem}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ef5350 !important}
+
+/* ASSOCIAÇÃO */
+.association{background:var(--rust);padding:5rem 2rem;text-align:center}
+.assoc-address{background:rgba(0,0,0,0.2);display:inline-block;padding:1.5rem 2.5rem;border-radius:4px;margin-top:1rem}
+.assoc-address p{color:rgba(255,255,255,0.8);font-size:14px;line-height:2}
+.assoc-address strong{color:#fff}
+
+footer{background:var(--ink);padding:2.5rem 2rem;text-align:center;border-top:1px solid rgba(184,146,42,0.15)}
+footer p{font-size:13px;color:rgba(255,255,255,0.4);margin-bottom:0.5rem}
+footer a{color:var(--gold);text-decoration:none}
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hg-grid,.origins-grid,.territory-grid,.cansiglio-grid,.contact-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .craft-two-col{grid-template-columns:1fr !important}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Os Cimbros <span>cimbros.com.br</span></a>
+    <div class="nav-links">
+      <a href="#historia">História Geral</a>
+      <a href="#origens">Na Itália</a>
+      <a href="#assentamentos">Assentamentos</a>
+      <a href="#lingua">Língua</a>
+      <a href="#cansiglio">Cansiglio</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"><div class="hero-bg-pat"></div></div>
+  <div class="hero-content">
+    <p class="eyebrow" style="color:var(--gold)">Da Jutlândia aos Alpes · Séculos de história</p>
+    <h1 class="hero-title">Os <em>Cimbros</em><br>da Itália</h1>
+    <p class="hero-sub">Um povo guerreiro que aterrorizou Roma e sobreviveu nas montanhas —<br>guardiões de uma língua milenar nas florestas alpinas do Vêneto.</p>
+    <p class="hero-cimbro">Alt Gatüünach · Bissakhot · Gaboonte · Èerda</p>
+    <div class="scroll-hint"></div>
+  </div>
+</div>
+
+<!-- INTRO BAND -->
+<div class="intro-band">
+  <p>Os Cimbros são uma <strong>minoria linguística germânica</strong> estabelecida nos Alpes vênetos. Sua língua, o <strong>Cimbro</strong>, é um idioma de origem alto-alemã medieval ainda vivo em algumas comunidades do planalto de Asiago, do Lèssinia e do Cansiglio.</p>
+</div>
+
+<!-- HISTÓRIA GERAL -->
+<section class="historia-geral" id="historia">
+  <div class="container">
+    <p class="hg-eyebrow">História Geral</p>
+    <h2 class="hg-title">Os Cimbros na Antiguidade:<br>um povo que sacudiu Roma</h2>
+    <div class="hg-divider"></div>
+    <div class="hg-grid">
+      <div class="hg-text">
+        <p class="lead lt">Antes de se tornarem os pacíficos artesãos da madeira nos Alpes italianos, os Cimbros foram um dos povos mais temidos da Antiguidade — guerreiros que infligiram a Roma algumas das piores derrotas de sua história.</p>
+        <p class="btext lt">Por volta de 120–115 a.C., por razões ainda debatidas — possivelmente mudanças climáticas e a elevação do nível do mar na Jutlândia —, os Cimbros partiram de suas terras originais na península escandinava e nas costas do mar Báltico. Juntaram-se aos Teutões e aos Ambrones e formaram uma das maiores migrações em massa da Antiguidade, estimada em centenas de milhares de pessoas com mulheres, crianças, gado e pertences em carroções.</p>
+        <p class="btext lt">A jornada durou mais de uma década e percorreu milhares de quilômetros: do Danúbio à Nórica, da Gália à Hispânia e, finalmente, à Itália. Em seu caminho, derrotaram repetidamente os exércitos romanos, provocando o que ficou conhecido como o <em>terror címbrico</em> — um estado de pânico que levou o Senado romano a declarar emergência nacional.</p>
+        <p class="btext lt">Foi diante dessa ameaça que Roma concedeu poderes extraordinários ao general Caio Mário, autorizando-o a reformar profundamente o exército. As chamadas <em>reformas marianas</em> transformaram as legiões numa força profissional e assalariada — uma das mudanças militares mais importantes da história ocidental.</p>
+        <div class="hg-quote">
+          <p>«O terror cimbrico tornou-se um bordão em Roma. O estado de emergência foi declarado e a constituição foi ignorada para que Caio Mário pudesse assumir o poder por cinco anos consecutivos.»</p>
+          <cite>— Guerra Cimbria, Wikipedia</cite>
+        </div>
+        <p class="btext lt">A derrota definitiva veio em 101 a.C., na Batalha de Vercelas (Vercelli), no norte da Itália. Os Cimbros foram praticamente aniquilados. As mulheres preferiram matar os filhos e se suicidar a se renderem à escravidão. Segundo os relatos antigos, 140.000 morreram em combate e 60.000 foram capturados. O rei Boiorix caiu no campo de batalha.</p>
+        <div class="migration-band">
+          <h3>O percurso da grande migração (120–101 a.C.)</h3>
+          <div class="migration-steps">
+            <span class="mstep highlight">Jutlândia</span>
+            <span class="mstep">→ Danúbio</span>
+            <span class="mstep">→ Nórica (113 a.C.)</span>
+            <span class="mstep">→ Gália</span>
+            <span class="mstep highlight">Arausio 105 a.C.</span>
+            <span class="mstep">→ Hispânia</span>
+            <span class="mstep">→ Gália Cisalpina</span>
+            <span class="mstep highlight">Vercelas 101 a.C.</span>
+          </div>
+        </div>
+        <div class="continuity-box">
+          <h3>O elo entre os Cimbros antigos e os italianos</h3>
+          <p>A relação entre os guerreiros da Jutlândia e os artesãos medievais dos Alpes vênetos é debatida. O linguista Johann Andreas Schmeller (1834) concluiu que a língua cimbra deriva do alemão meridional dos séculos XII e XIII, sugerindo colonização medieval bávara — não descendência direta dos Cimbros antigos. Porém a identidade histórica e o nome persistem, e muitos estudiosos reconhecem uma possível continuidade cultural.</p>
+        </div>
+      </div>
+      <div>
+        <p style="margin-bottom:1.5rem;font-family:'Cinzel',serif;font-size:13px;letter-spacing:0.08em;color:rgba(255,200,80,0.7);text-transform:uppercase">As grandes batalhas</p>
+        <div class="battles">
+          <div class="battle-card">
+            <div class="battle-year">113 a.C.</div>
+            <div class="battle-name">Batalha de Noreia</div>
+            <div class="battle-desc">Os Cimbros derrotam o exército do cônsul romano Cneu Papírio Carbão na Nórica (atual Áustria-Eslovênia). Primeira grande vitória cimbra contra Roma.</div>
+          </div>
+          <div class="battle-card">
+            <div class="battle-year">109–107 a.C.</div>
+            <div class="battle-name">Campanhas na Gália</div>
+            <div class="battle-desc">Os Cimbros e Teutões derrotam sucessivamente os cônsules Marco Júlio Silano e Lúcio Cássio Longino (na Batalha de Burdigala, atual Bordeaux).</div>
+          </div>
+          <div class="battle-card">
+            <div class="battle-year">105 a.C.</div>
+            <div class="battle-name">Batalha de Aráusio</div>
+            <div class="battle-desc">Maior derrota romana em mais de cem anos. Os Cimbros e Teutões aniquilam dois exércitos consulares perto de Orange, na Gália. Roma entra em pânico.</div>
+          </div>
+          <div class="battle-card">
+            <div class="battle-year">102 a.C.</div>
+            <div class="battle-name">Batalha de Águas Sêxtias</div>
+            <div class="battle-desc">Caio Mário derrota os Teutões e Ambrones na Gália. Os Cimbros cruzam os Alpes pelo passo do Brennero e entram na Itália do norte.</div>
+          </div>
+          <div class="battle-card victory">
+            <div class="battle-year">101 a.C.</div>
+            <div class="battle-name">Batalha de Vercelas</div>
+            <div class="battle-desc">Nas planícies Raudinas, Caio Mário aniquila os Cimbros. O rei Boiorix morre. Estimam-se 140.000 mortos e 60.000 capturados. Fim da grande migração.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORIGENS NA ITÁLIA -->
+<section class="origins" id="origens">
+  <div class="container">
+    <div class="origins-grid">
+      <div>
+        <p class="eyebrow">As Origens na Itália</p>
+        <h2 class="sec-title">De colonos medievais<br>a minoria linguística</h2>
+        <div class="divider"></div>
+        <p class="lead">Após a devastação de Vercelas, os Cimbros não desapareceram completamente. Nos séculos seguintes, colonos de língua germânica provenientes da Bavária e do Tirol se estabeleceram nos Alpes vênetos — e são eles os ancestrais dos Cimbros italianos de hoje.</p>
+        <p class="btext">A teoria mais aceita pela comunidade científica, formulada pelo linguista Johann Andreas Schmeller em 1834, indica que entre os séculos X e XII, senhores feudais trouxeram colonos germânicos para desbravarem os planaltos despovoados do Vicentino. Esses colonos conservaram sua língua e suas tradições ao longo dos séculos.</p>
+        <p class="btext">Esses colonos se estabeleceram no que hoje são os <strong>Sete Comunas</strong> (Siben Komünen) e nas áreas circundantes. Do núcleo original de Roana, entre os séculos XVIII e XIX, famílias cimbras chegaram até a floresta do Cansiglio.</p>
+      </div>
+      <div style="position:sticky;top:100px">
+        <div class="tl-item"><div class="tl-dot">X</div><div class="tl-content"><h4>Séculos X–XII</h4><p>Primeiros assentamentos de colonos germânicos nos planaltos vênetos. Fundação dos núcleos dos Sete e Treze Comunas.</p></div></div>
+        <div class="tl-item"><div class="tl-dot">XIV</div><div class="tl-content"><h4>Séculos XIV–XV</h4><p>A língua cimbra se estrutura como idioma autônomo. As comunidades gozam de autonomia sob a República de Veneza.</p></div></div>
+        <div class="tl-item"><div class="tl-dot">1798</div><div class="tl-content"><h4>Final do século XVIII</h4><p>Azzalini Domenico de Roana instala-se na floresta do Cansiglio, contratado pelo Arsenal veneziano para produzir aduelas de faia.</p></div></div>
+        <div class="tl-item"><div class="tl-dot">1862</div><div class="tl-content"><h4>Meados do século XIX</h4><p>A comunidade cimbra do Cansiglio já conta 203 pessoas em cinco colônias. As sete famílias fundadoras são reconhecidas oficialmente.</p></div></div>
+        <div class="tl-item"><div class="tl-dot">1999</div><div class="tl-content"><h4>Lei n.º 482/1999</h4><p>A língua cimbra é reconhecida e protegida pela lei italiana como minoria linguística histórica.</p></div></div>
+        <div class="tl-item"><div class="tl-dot">hoje</div><div class="tl-content"><h4>Hoje</h4><p>Associações culturais, museus e publicações preservam o patrimônio cimbro nos Alpes vênetos.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSENTAMENTOS -->
+<section class="settlements" id="assentamentos">
+  <div class="container">
+    <p class="eyebrow">Os Assentamentos</p>
+    <h2 class="sec-title">Três ilhas linguísticas<br>nos Alpes Vênetos</h2>
+    <div class="divider"></div>
+    <p class="lead" style="max-width:700px">Os Cimbros vivem ainda hoje em três principais áreas geográficas do nordeste italiano, cada uma com suas peculiaridades históricas e dialetais.</p>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">⛰️</div>
+        <h3>Os Sete Comunas</h3>
+        <p>O planalto de Asiago (VI) é o coração histórico da cultura cimbra. Os sete municípios — Asiago, Rotzo, Roana, Gallio, Enego, Foza e Lusiana — preservam a tradição mais rica. De Roana partiram as famílias que colonizaram o Cansiglio.</p>
+      </div>
+      <div class="card rust">
+        <div class="card-icon">🏔️</div>
+        <h3>Os Treze Comunas</h3>
+        <p>O Monte Lessinia, no Veronês, abriga a outra grande comunidade cimbra histórica. Os Treze Comunas da Lessinia têm uma variante dialetal própria e um rico patrimônio de tradições agropastoris.</p>
+      </div>
+      <div class="card forest">
+        <div class="card-icon">🌲</div>
+        <h3>O Cansiglio</h3>
+        <p>Entre Belluno, Treviso e Pordenone estende-se a Floresta do Cansiglio. Aqui, a partir do início do século XIX, instalaram-se famílias cimbras vindas de Roana, dedicadas ao trabalho da madeira de faia para o Arsenal veneziano.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LÍNGUA -->
+<section class="language" id="lingua">
+  <div class="container">
+    <p class="eyebrow">A Língua Cimbra</p>
+    <h2 class="sec-title lt">Uma língua antiga<br>entre as montanhas</h2>
+    <div class="divider"></div>
+    <p class="lead lt">O Cimbro é um idioma germânico de origem alto-alemã medieval. Protegido pela lei italiana n.º 482/1999, é hoje falado por algumas centenas de pessoas e ativamente preservado por associações culturais e institutos de pesquisa.</p>
+    <p class="btext lt">A língua cimbra se distingue do alemão moderno por conservar arcaísmos medievais, vocábulos de provável origem bávara e influências vênetas e latinas adquiridas ao longo dos séculos. No Cansiglio, o cimbro se extinguiu como língua cotidiana no século XX, mas permanecem testemunhos nos documentos históricos e na memória dos mais velhos.</p>
+    <div class="cimbro-words">
+      <div class="word-card"><div class="word-cimbro">Alt Gatüünach</div><div class="word-label">Em Cimbro</div><div class="word-port">Boa tarde</div></div>
+      <div class="word-card"><div class="word-cimbro">Bissakhot</div><div class="word-label">Em Cimbro</div><div class="word-port">Bom dia</div></div>
+      <div class="word-card"><div class="word-cimbro">Gaboonte</div><div class="word-label">Em Cimbro</div><div class="word-port">Boa noite</div></div>
+      <div class="word-card"><div class="word-cimbro">Èerda</div><div class="word-label">Em Cimbro</div><div class="word-port">Terra / Mundo</div></div>
+      <div class="word-card"><div class="word-cimbro">Tzimbar</div><div class="word-label">Em Cimbro</div><div class="word-port">Cimbro</div></div>
+      <div class="word-card"><div class="word-cimbro">Bint</div><div class="word-label">Em Cimbro</div><div class="word-port">Criança</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CANSIGLIO -->
+<section class="territory" id="cansiglio">
+  <div class="container">
+    <div class="territory-grid">
+      <div>
+        <p class="eyebrow" style="color:rgba(255,255,255,0.5)">O Território</p>
+        <h2 class="sec-title" style="color:var(--parchment)">A Floresta do Cansiglio</h2>
+        <div class="divider"></div>
+        <p class="lead" style="color:rgba(255,245,220,0.9)">Uma das maiores florestas de faias da Europa, coração pulsante da comunidade cimbra do Cansiglio, a 1.000 metros de altitude entre as províncias de Belluno, Treviso e Pordenone.</p>
+        <p class="btext" style="color:rgba(255,255,255,0.72)">A floresta foi escolhida pela República de Veneza como reserva para o Arsenal. Essa função atraiu os Cimbros de Roana, mestres no artesanato da faia. A comunidade vivia em isolamento, falava sua própria língua e construiu aldeias com característicos "casoni" de madeira.</p>
+        <div class="villages">
+          <div class="village-item"><div class="village-dot"></div><span class="village-name">Pian dell'Osteria</span><span class="village-desc">Aldeia principal</span></div>
+          <div class="village-item"><div class="village-dot"></div><span class="village-name">Vallorch</span><span class="village-desc">Fundada pelos Azzalini</span></div>
+          <div class="village-item"><div class="village-dot"></div><span class="village-name">Canaie</span><span class="village-desc">Família Gandin e Slaviero</span></div>
+          <div class="village-item"><div class="village-dot"></div><span class="village-name">Pian dei Lovi</span><span class="village-desc">Primeiro assentamento</span></div>
+          <div class="village-item"><div class="village-dot"></div><span class="village-name">Campon · Le Rotte</span><span class="village-desc">Aldeias históricas</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="forest-box">
+          <h3>O Cansiglio em números</h3>
+          <p>Uma floresta vasta e silenciosa que guarda a memória de um povo antigo.</p>
+          <div class="f-stat">
+            <div class="stat"><div class="stat-num">~7.000</div><div class="stat-label">hectares</div></div>
+            <div class="stat"><div class="stat-num">1.000 m</div><div class="stat-label">altitude média</div></div>
+            <div class="stat"><div class="stat-num">5</div><div class="stat-label">aldeias cimbras</div></div>
+          </div>
+        </div>
+        <div class="forest-box" style="margin-top:1.5rem">
+          <h3>As famílias fundadoras</h3>
+          <p style="margin-bottom:1rem">As sete firmas originais reconhecidas em 1862:</p>
+          <p style="font-size:13px;color:rgba(255,255,255,0.6);line-height:2.2">Azzalini · Gandin · Slaviero · Bonato · Martello · Laser · Banato</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTESANATO -->
+<section class="craft" id="artesanato">
+  <div class="container">
+    <p class="eyebrow">Costumes e Tradições</p>
+    <h2 class="sec-title">O artesanato da madeira:<br>o S-ciapar</h2>
+    <div class="divider"></div>
+    <div class="craft-two-col" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start">
+      <div>
+        <p class="lead">O <em>S-ciapar</em> é o nome do artesanato cimbro por excelência: a transformação da faia em peneiras, caixas, aduelas e outros manufatos comercializados em toda a bacia do Mediterrâneo.</p>
+        <p class="btext">Em 1862, a comunidade já contava 203 indivíduos em cinco colônias. O comércio das manufaturas atingia a Dalmácia, a Grécia, a Turquia e as costas adriáticas.</p>
+        <div class="craft-quote">
+          <p>«Quando eu era criança, a avó Luigia, o avô Costantino Giovanni e Siaviero Ernesto, sentados ao "fogher", diziam: "Chegaram a Pian dei Lovi um século atrás e eram quatro rapazes".»</p>
+          <cite>— Aurelia Azzalini, testemunho de 1902</cite>
+        </div>
+      </div>
+      <div>
+        <p class="btext" style="margin-bottom:1.5rem">Os instrumentos do S-ciapar, transmitidos de geração em geração:</p>
+        <div class="tools-grid">
+          <div class="tool-item"><div class="tool-name">Stiga</div><div class="tool-desc">Escada com degraus para alisar as tábuas</div></div>
+          <div class="tool-item"><div class="tool-name">Haka</div><div class="tool-desc">Machado com cabo graduado para medidas</div></div>
+          <div class="tool-item"><div class="tool-name">Piegador</div><div class="tool-desc">Manivela para curvar as peneiras</div></div>
+          <div class="tool-item"><div class="tool-name">Zobranal</div><div class="tool-desc">Faca de dois cabos para alisar</div></div>
+          <div class="tool-item"><div class="tool-name">Trabacal</div><div class="tool-desc">Cunhas para rachar a madeira</div></div>
+          <div class="tool-item"><div class="tool-name">Sàit</div><div class="tool-desc">Tábua trapezoidal trabalhada à mão</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFIL HISTÓRICO -->
+<section style="background:var(--white);padding:5rem 2rem">
+  <div class="container">
+    <div class="cansiglio-grid">
+      <div>
+        <p class="eyebrow">Perfil Histórico</p>
+        <h2 class="sec-title">Uma comunidade orgulhosa<br>e independente</h2>
+        <div class="divider"></div>
+        <p class="lead">Por gerações, os Cimbros do Cansiglio viveram em isolamento voluntário, preservando sua identidade com orgulho indomável.</p>
+        <p class="btext">Os casamentos aconteciam entre conterrâneos; as mães preferiam voltar a Roana para dar à luz a pedir ajuda nos povoados vizinhos. Falavam o Cimbro — que os vizinhos chamavam de "Cruck" — até que o idioma se extinguiu no século XX.</p>
+        <p class="btext">A invasão de 1917–18 e as devastações nazistas empurraram grande parte dos Cimbros a abandonar a floresta, orientando-se para estalagens e hospedarias nas áreas circundantes.</p>
+      </div>
+      <div>
+        <div class="hl-box"><h4>A primeira imigração</h4><p>Em 1798, Azzalini Domenico de Roana instala-se no Cansiglio, contratado pelo Arsenal veneziano para produzir aduelas de faia. Fundador da comunidade cimbra do Cansiglio.</p></div>
+        <div class="hl-box"><h4>A resistência partisã</h4><p>Azzalini Leda foi a primeira partisã do Cansiglio, com o codinome "Marisca". Um exemplo de como a comunidade cimbra participou da luta de libertação.</p></div>
+        <div class="hl-box"><h4>O poeta cimbro</h4><p>Agostino Azzalini, emigrado para a Austrália por cinco anos, tornou-se o poeta dos Cimbros do Cansiglio com versos em "Tempi de na olta".</p></div>
+        <div class="hl-box" style="border-left:3px solid var(--rust)"><h4>Santina Azzalini</h4><p>A octogenária Santina voltava todos os dias à floresta para horas de paz. Em 3 de novembro de 1962, foi encontrada apagada sobre um leito de gravetos, no lugar onde nascera.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSOCIAÇÃO -->
+<section class="association" id="associacao">
+  <div class="container">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.6)">Hoje</p>
+    <h2 class="sec-title" style="color:#fff">Associação Cultural<br>Cimbros do Cansiglio</h2>
+    <div class="divider" style="background:rgba(255,255,255,0.4);margin:0 auto 2rem"></div>
+    <p class="lead" style="color:rgba(255,255,255,0.85);max-width:700px;margin:0 auto 2.5rem">Fundada para recuperar e valorizar o patrimônio histórico-cultural dos Cimbros do Cansiglio, a associação promove pesquisa, eventos e o Centro de Cultura MUC — Museu do Homem no Cansiglio.</p>
+    <div class="assoc-address">
+      <p><strong>Floresta do Cansiglio</strong><br>Aldeia Cimbra de Pian Osteria s/n<br>32010 Tambre (Belluno) — Itália<br><br>
+      <a href="http://cimbridelcansiglio.it" style="color:rgba(255,255,255,0.8)">cimbridelcansiglio.it</a> &nbsp;·&nbsp;
+      <a href="https://www.facebook.com/cimbridelcansiglio/" style="color:rgba(255,255,255,0.8)">Facebook</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DE CONTATO -->
+<section class="contact-section" id="contato">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Contato</p>
+        <h2 class="sec-title">Fale com a<br>Associação</h2>
+        <div class="divider"></div>
+        <p class="btext">Tem alguma pergunta sobre a história dos Cimbros, deseja colaborar com a associação, ou quer saber mais sobre os eventos culturais? Entre em contato conosco.</p>
+        <p class="btext">Também recebemos contribuições de pesquisadores, descendentes de famílias cimbras e entusiastas da cultura germânica medieval.</p>
+        <div style="margin-top:2rem">
+          <div class="contact-detail">
+            <span class="contact-icon">📍</span>
+            <p><strong>Endereço</strong>Aldeia Cimbra de Pian Osteria s/n<br>32010 Tambre (Belluno) — Itália</p>
+          </div>
+          <div class="contact-detail">
+            <span class="contact-icon">🌐</span>
+            <p><strong>Site</strong><a href="http://www.cimbros.com.br" style="color:var(--gold)">www.cimbros.com.br</a></p>
+          </div>
+          <div class="contact-detail">
+            <span class="contact-icon">📘</span>
+            <p><strong>Facebook</strong><a href="https://www.facebook.com/cimbridelcansiglio/" style="color:var(--gold)">Cimbri del Cansiglio</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="form-wrap">
+
+          <!-- Mensagem de sucesso (gerenciada pelo @formspree/ajax) -->
+          <div data-fs-success>
+            ✅ <strong>Mensagem enviada com sucesso!</strong><br>
+            Obrigado pelo contato. Responderemos em breve para o e-mail informado.
+          </div>
+
+          <!-- Erro geral do formulário -->
+          <div data-fs-error></div>
+
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo"
+                       data-fs-field required>
+                <span data-fs-error="nome"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com"
+                       data-fs-field required>
+                <span data-fs-error="email"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto" data-fs-field>
+                <option value="">Selecione um assunto...</option>
+                <option value="historia">Pesquisa histórica</option>
+                <option value="descendente">Sou descendente de família cimbra</option>
+                <option value="eventos">Eventos e visitas</option>
+                <option value="colaboracao">Colaboração / parceria</option>
+                <option value="imprensa">Imprensa e mídia</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..."
+                        data-fs-field required></textarea>
+              <span data-fs-error="mensagem"></span>
+            </div>
+            <!-- Campos ocultos Formspree -->
+            <input type="hidden" name="_replyto" value="flaviocsp@terra.com.br">
+            <input type="hidden" name="_subject" value="Mensagem recebida via cimbros.com.br">
+            <button type="submit" class="btn-submit" data-fs-submit-btn>Enviar Mensagem →</button>
+            <p class="form-note">Sua mensagem será enviada diretamente para a associação.<br>Respondemos em até 5 dias úteis.</p>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <strong style="color:rgba(255,255,255,0.6)">Associação Cultural Cimbros do Cansiglio</strong> · <a href="http://www.cimbros.com.br">www.cimbros.com.br</a></p>
+  <p style="margin-top:0.5rem">Conteúdo elaborado com base no site <a href="http://cimbridelcansiglio.it">cimbridelcansiglio.it</a></p>
+  <p style="margin-top:0.5rem;font-size:12px;color:rgba(255,255,255,0.2)">História, Cultura e Tradições dos Cimbros da Itália</p>
+</footer>
+
+<!-- Formspree Ajax SDK -->
+<script>
+  window.formspree = window.formspree || function () {
+    (formspree.q = formspree.q || []).push(arguments);
+  };
+  formspree('initForm', { formElement: '#contactForm', formId: 'xaqgyzja' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>
